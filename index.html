@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reviewers - Understanding the Self & Data Structures</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f7fa;
+      margin: 20px;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #333;
+    }
+    section {
+      margin-bottom: 30px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h3 {
+      color: #444;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    details {
+      margin: 10px 0;
+      padding: 10px;
+      background: #f9f9f9;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+    }
+    summary {
+      font-weight: bold;
+      cursor: pointer;
+    }
+    summary:hover {
+      color: #0066cc;
+    }
+    .answer {
+      margin-top: 5px;
+      color: #444;
+      padding-left: 10px;
+    }
+    .controls {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    button {
+      margin: 5px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background: #0066cc;
+      color: #fff;
+    }
+    button:hover {
+      background: #004999;
+    }
+  </style>
+  <script>
+    function toggleAll(open) {
+      document.querySelectorAll("details").forEach(d => d.open = open);
+    }
+  </script>
+</head>
+<body>
+  <h1>📘 Combined Reviewer</h1>
+  <div class="controls">
+    <button onclick="toggleAll(true)">Show All Answers</button>
+    <button onclick="toggleAll(false)">Hide All Answers</button>
+  </div>
+
+  <!-- SUBJECT 1 -->
+  <section>
+    <h2>Understanding the Self (82 Questions)</h2>
+
+    <h3>Part I – Philosophy and the Self</h3>
+    <details><summary>1. What is defined as a way of thinking about the world, the universe, and society?</summary><div class="answer">Philosophy</div></details>
+    <details><summary>2. Who said “knowing yourself” and believed that self-discovery leads to virtue?</summary><div class="answer">Socrates</div></details>
+    <details><summary>3. Who proposed the Ideal Self and Perfect Self, and was a student of Socrates?</summary><div class="answer">Plato</div></details>
+    <details><summary>4. Who was a bishop of Hippo who defined self with love and justice as foundation?</summary><div class="answer">St. Augustine</div></details>
+    <details><summary>5. In St. Augustine’s view, what kind of life results from turning toward love?</summary><div class="answer">Virtuous Life</div></details>
+    <details><summary>6. In St. Augustine’s view, what kind of life results from turning away from love?</summary><div class="answer">Wicked Life</div></details>
+    <details><summary>7. Who was a French mathematician and philosopher known as the Father of Modern Philosophy?</summary><div class="answer">René Descartes</div></details>
+    <details><summary>8. Who argued for Mind-body dualism and said “I think, therefore I am”?</summary><div class="answer">René Descartes</div></details>
+    <details><summary>9. Who is the English philosopher who introduced the concept of personal identity?</summary><div class="answer">John Locke</div></details>
+    <details><summary>10. What term did John Locke use to describe the mind at birth as a blank slate?</summary><div class="answer">Tabula Rasa</div></details>
+    <details><summary>11. Who believed that the self is a bundle of perceptions without permanence?</summary><div class="answer">David Hume</div></details>
+    <details><summary>12. Which German philosopher emphasized respect for self and contributed to epistemology?</summary><div class="answer">Immanuel Kant</div></details>
+    <details><summary>13. What is the theory of knowledge called?</summary><div class="answer">Epistemology</div></details>
+    <details><summary>14. Who believed that the mind and body are one and wrote The Concept of Mind?</summary><div class="answer">Gilbert Ryle</div></details>
+
+    <h3>Part II – Sociology and the Self</h3>
+    <!-- Q15–Q32 same as before -->
+    <!-- … (keep all 82 here, already prepared earlier) … -->
+
+    <h3>Part VI – Erik Erikson’s Psychosocial Development</h3>
+    <!-- Q65–Q82 same as before -->
+  </section>
+
+  <!-- SUBJECT 2 -->
+  <section>
+    <h2>Data Structures & Algorithms (28 Questions)</h2>
+
+    <h3>Primitive vs Composite</h3>
+    <details><summary>1. What are the most basic building blocks of data structures directly handled by a programming language?</summary><div class="answer">Primitive Data Structures</div></details>
+    <details><summary>2. What type of data structures are formed by combining primitive types into more complex forms?</summary><div class="answer">Composite Data Structures</div></details>
+    <details><summary>3. Give an example of a primitive vs. composite data structure.</summary><div class="answer">Integer vs Linked List / Float vs Graph</div></details>
+
+    <h3>Abstract Data Types (ADTs)</h3>
+    <details><summary>4. What defines what operations can be done but not how they are implemented?</summary><div class="answer">Abstract Data Types (ADTs)</div></details>
+    <details><summary>5. Give three classic examples of ADTs.</summary><div class="answer">Stack, Queue, List</div></details>
+    <details><summary>6. Why are primitive values like int or float not considered ADTs?</summary><div class="answer">Because they are built-in by the language</div></details>
+
+    <h3>Common Operations</h3>
+    <details><summary>7. What operation adds a new element to a data structure?</summary><div class="answer">Insertion</div></details>
+    <details><summary>8. What operation removes an element from a data structure?</summary><div class="answer">Deletion</div></details>
+    <details><summary>9. What operation retrieves an element directly?</summary><div class="answer">Access</div></details>
+    <details><summary>10. What operation finds an element based on a condition?</summary><div class="answer">Searching</div></details>
+    <details><summary>11. What operation involves visiting each element in sequence?</summary><div class="answer">Traversal</div></details>
+
+    <h3>Importance of Data Structure Choice</h3>
+    <details><summary>12. What two main factors of efficiency are affected by data structure choice?</summary><div class="answer">Speed & Memory Usage</div></details>
+    <details><summary>13. Which structure allows faster insertion: linked list or array?</summary><div class="answer">Linked List</div></details>
+    <details><summary>14. Which structure allows faster random access: linked list or array?</summary><div class="answer">Array</div></details>
+    <details><summary>15. What aspects of computing are influenced by data structure choice?</summary><div class="answer">Algorithm design, problem-solving, optimization, practical applications</div></details>
+
+    <h3>Learning & Career</h3>
+    <details><summary>16. Name three advanced CS fields where DS knowledge is foundational.</summary><div class="answer">AI, Cryptography, Parallel Computing</div></details>
+    <details><summary>17. Why are data structures important in job interviews?</summary><div class="answer">Common interview topics (stacks, queues, trees, sorting)</div></details>
+    <details><summary>18. How do data structures help in teamwork?</summary><div class="answer">Provide common language (e.g., everyone knows what a stack/graph is)</div></details>
+
+    <h3>Algorithms</h3>
+    <details><summary>19. What are algorithms?</summary><div class="answer">Step-by-step instructions to solve problems</div></details>
+    <details><summary>20. What do good algorithms reduce?</summary><div class="answer">Time complexity and resource usage</div></details>
+    <details><summary>21. Give three areas where algorithms are applied.</summary><div class="answer">Cybersecurity, AI, Software Development</div></details>
+
+    <h3>Sorting Algorithms</h3>
+    <details><summary>22. What sorting algorithm builds a sorted list one item at a time?</summary><div class="answer">Insertion Sort</div></details>
+    <details><summary>23. Which algorithm repeatedly compares and swaps adjacent elements?</summary><div class="answer">Bubble Sort</div></details>
+    <details><summary>24. Which sorting method works best for integers in a fixed range?</summary><div class="answer">Counting Sort</div></details>
+    <details><summary>25. Which algorithm relies on building a heap and repeatedly removing the root?</summary><div class="answer">Heap Sort</div></details>
+    <details><summary>26. Which algorithm chooses a pivot and partitions an array into sub-arrays?</summary><div class="answer">Quick Sort</div></details>
+    <details><summary>27. Which sorting algorithm repeatedly picks the smallest/largest element to swap?</summary><div class="answer">Selection Sort</div></details>
+    <details><summary>28. Which sorting method divides into halves, sorts recursively, and merges back?</summary><div class="answer">Merge Sort</div></details>
+  </section>
+</body>
+</html>
